@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота 1</title>
+</head>
+<body>
+
+<table border="1" width="100%" cellspacing="0" cellpadding="10">
+    <tr>
+        <td colspan="2">
+            <h1>Лабораторна робота 1</h1>
+        </td>
+    </tr>
+
+    <tr>
+        <td width="25%" valign="top">
+            <h2>Навігація</h2>
+            <ul>
+                <li><a href="#math">Математичний фрагмент</a></li>
+                <li><a href="#subjects">Дисципліни 3-го курсу</a></li>
+                <li><a href="#chemistry">Таблиця елементів</a></li>
+                <li><a href="#pc-form">Форма ПК</a></li>
+                <li><a href="#map">Карта зображення</a></li>
+            </ul>
+
+            <p>Приклад використання спеціальних символів:
+                &alpha;&rarr;&beta;, &lt;HTML&gt;, &copy; ЛБ 1</p>
+        </td>
+
+        <td valign="top">
+
+            <h2 id="math">Математичний фрагмент: перестановки</h2>
+            <p>
+                Загальна кількість перестановок з <i>n</i> елементів
+                дорівнює <b>добутку всіх цілих чисел</b> від 
+                <i>1</i> до <i>n</i>:
+            </p>
+            <p>
+                P<sub>n</sub> = 1 &middot; 2 &middot; 3 &middot; &hellip; &middot; (n&nbsp;&minus;&nbsp;2)
+                &middot; (n&nbsp;&minus;&nbsp;1) &middot; n.
+            </p>
+
+            <h2 id="subjects">Дисципліни 3-го курсу</h2>
+            <p>Нижче наведено <b>список дисциплін 3-го курсу</b>, оформлений як список визначень:</p>
+
+            <dl>
+                <dt>*ВР</dt>
+                <dd>Веб-розробка</dd>
+
+                <dt>*Soft skills</dt>
+                <dd>Soft skills: соціально-психологічні аспекти професійної компетентності</dd>
+
+                <dt>АК</dt>
+                <dd>Архітектура комп’ютерів</dd>
+
+                <dt>КСх</dt>
+                <dd>Комп’ютерна схемотехніка</dd>
+
+                <dt>КПпро</dt>
+                <dd>Крос-платформне програмування</dd>
+
+                <dt>*МодС</dt>
+                <dd>Моделювання систем</dd>
+
+                <dt>*ПУ</dt>
+                <dd>Психологія управління</dd>
+
+                <dt>СПЗ</dt>
+                <dd>Системне програмне забезпечення</dd>
+
+                <dt>*СПтК</dt>
+                <dd>Соціальна психологія і конфліктологія</dd>
+
+                <dt>*ТПрЗ</dt>
+                <dd>Тестування програмного забезпечення</dd>
+
+                <dt>ФВ</dt>
+                <dd>Фізичне виховання (за рахунок вільного часу студентів)</dd>
+            </dl>
+
+            <h2 id="chemistry">Фрагмент періодичної системи хімічних елементів</h2>
+            <p>Приклад <b>табличного подання</b> частини періодичної системи:</p>
+
+            <table border="1" cellspacing="0" cellpadding="5">
+                <tr>
+                    <th>№</th><th>Символ</th><th>Назва</th><th>Атомна маса</th>
+                </tr>
+                <tr><td>1</td><td>H</td><td>Гідроген</td><td>1.008</td></tr>
+                <tr><td>2</td><td>He</td><td>Гелій</td><td>4.003</td></tr>
+                <tr><td>3</td><td>Li</td><td>Літій</td><td>6.941</td></tr>
+                <tr><td>4</td><td>Be</td><td>Берилій</td><td>9.012</td></tr>
+                <tr><td>5</td><td>B</td><td>Бор</td><td>10.811</td></tr>
+            </table>
+
+            <h2 id="pc-form">Форма введення інформації про комплектуючі ПК</h2>
+            <p>Заповни форму, щоб описати конфігурацію свого персонального комп'ютера.</p>
+
+            <form action="#" method="get">
+                <p><label>Процесор: <input type="text" name="cpu"></label></p>
+                <p><label>Оперативна пам'ять (ГБ): <input type="number" name="ram"></label></p>
+
+                <p>Тип накопичувача:<br>
+                    <label><input type="radio" name="drive" value="HDD"> HDD</label><br>
+                    <label><input type="radio" name="drive" value="SSD"> SSD</label><br>
+                    <label><input type="radio" name="drive" value="Hybrid"> Hybrid</label>
+                </p>
+
+                <p><label>Відеокарта: <input type="text" name="gpu"></label></p>
+
+                <p>Додаткове обладнання:<br>
+                    <label><input type="checkbox" name="extra" value="wifi"> Wi-Fi адаптер</label><br>
+                    <label><input type="checkbox" name="extra" value="sound"> Звукова карта</label><br>
+                    <label><input type="checkbox" name="extra" value="cooling"> Додаткове охолодження</label>
+                </p>
+
+                <p><label>Коментар:<br>
+                <textarea name="comment" rows="4" cols="40"></textarea>
+                </label></p>
+
+                <p>
+                    <input type="submit" value="Надіслати">
+                    <input type="reset" value="Очистити">
+                </p>
+            </form>
+
+            <h2 id="map">Карта зображення ХНУРЕ</h2>
+<p>Клік по різних частинах картинки переводить на сайт ХНУРЕ, сайт факультету або на розклад.</p>
+
+<img src="./1.jpg"
+     alt="Карта ХНУРЕ" usemap="#nuremap">
+
+<map name="nuremap">
+
+    <!-- Ліва область: головний сайт ХНУРЕ -->
+    <area shape="rect" coords="0,0,200,200"
+          href="https://nure.ua/"
+          alt="Головний сайт ХНУРЕ"
+          target="_blank">
+
+    <!-- Центральна область: сайт факультету КІУ -->
+    <area shape="rect" coords="200,0,400,200"
+          href="https://nure.ua/faculty/fakultet-kompyuternoyi-inzheneriyi-ta-upravlinnya"
+          alt="Факультет КІУ"
+          target="_blank">
+
+    <!-- Права область: сторінка розкладу ХНУРЕ -->
+    <area shape="rect" coords="400,0,600,200"
+          href="https://cist.nure.ua/ias/app/tt/f?p=778:2:2835120618038978::NO"
+          alt="Розклад ХНУРЕ"
+          target="_blank">
+
+</map>
+
+
+    <tr>
+        <td colspan="2">
+            <p>&copy; Лабораторна робота 1</p>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>
